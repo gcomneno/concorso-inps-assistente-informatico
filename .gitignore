@@ -1,0 +1,36 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local environment
+.env
+.env.*
+.venv/
+venv/
+
+# Python/cache noise
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Personal/private material
+private/
+personal/
+receipts/
+ricevute/
+domande/
+*.pdf
+*.doc
+*.docx
+*.odt
+*.ods
+*.xlsx
+
+# Temporary files
+tmp/
+*.tmp
