@@ -14,3 +14,7 @@ Il repository raccoglie:
 - riferimenti alle fonti ufficiali.
 
 Obiettivo: trasformare lo studio per concorso in materiale versionato, riutilizzabile e utile anche ad altri candidati.
+
+## 2026-06-28
+
+News: added the first GDPR lesson, quiz, glossary, roadmap and public study structure.
