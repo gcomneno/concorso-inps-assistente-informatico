@@ -24,8 +24,11 @@ Ogni argomento viene trattato con:
 ## Stato
 
 - Candidatura: inviata con successo.
-- Preparazione: avviata.
-- Prima area: GDPR e sicurezza informatica.
+- Repository preparation: Prepared.
+- Learner activity: not studied.
+- Prima area preparata in forma legacy: GDPR e sicurezza informatica.
+
+Il repository distingue tra materiale preparato e attività realmente svolta. `Prepared` non significa `Studied`.
 
 ## Avvertenza
 

@@ -34,3 +34,7 @@ domande/
 # Temporary files
 tmp/
 *.tmp
+
+# Private source material
+sources/private/
+sources/**/private/
