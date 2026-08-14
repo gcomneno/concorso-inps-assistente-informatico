@@ -85,16 +85,22 @@ else
 fi
 
 printf '\n===== ANTI-LEAKAGE QUIZ =====\n'
+leak_pattern='risposta corretta|correct answer|answer key|solution|soluzione|motivazione|takeaway|errore mentale|riferimento'
 if command -v rg >/dev/null 2>&1; then
-  if rg -n -i 'risposta corretta|correct answer|answer key|solution|soluzione|motivazione|takeaway|errore mentale|riferimento' docs/quiz; then
+  if rg -n -i "$leak_pattern" docs/quiz; then
     printf 'ERRORE: possibile leakage nei quiz.\n'
     failures=$((failures + 1))
   else
     printf 'OK: nessun leakage lessicale nei quiz.\n'
   fi
 else
-  printf 'ERRORE: rg non disponibile.\n'
-  failures=$((failures + 1))
+  printf 'INFO: rg non disponibile, uso grep come fallback.\n'
+  if grep -R -n -i -E "$leak_pattern" docs/quiz; then
+    printf 'ERRORE: possibile leakage nei quiz.\n'
+    failures=$((failures + 1))
+  else
+    printf 'OK: nessun leakage lessicale nei quiz.\n'
+  fi
 fi
 
 printf '\n===== COVERAGE REVIEW =====\n'
